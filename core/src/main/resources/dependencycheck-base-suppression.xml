@@ -5130,20 +5130,6 @@
     </suppress>
     <suppress base="true">
         <notes><![CDATA[
-        FP per issue #4949
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/org\.curioswitch\.curiostack/protobuf-jackson@.*$</packageUrl>
-        <cpe>cpe:/a:grpc:grpc</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
-        FP per issue #4948
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/io\.opentracing\.contrib/opentracing-grpc@.*$</packageUrl>
-        <cpe>cpe:/a:grpc:grpc</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
         FP per issue #4693
         ]]></notes>
         <packageUrl regex="true">^pkg:maven/io\.zipkin\.reporter2/zipkin-reporter@.*$</packageUrl>
@@ -5162,13 +5148,6 @@
         ]]></notes>
         <packageUrl regex="true">^pkg:maven/org\.junit\.jupiter/junit-jupiter-engine@.*$</packageUrl>
         <cpe regex="true">cpe:/a:fan_platform(_project)?:fan_platform.*</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
-        FP per issue #5017
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/com\.google\.api\.grpc/grpc-google-iam-v1@.*$</packageUrl>
-        <cpe>cpe:/a:grpc:grpc</cpe>
     </suppress>
     <suppress base="true">
         <notes><![CDATA[
@@ -5355,13 +5334,6 @@
     </suppress>
     <suppress base="true">
         <notes><![CDATA[
-        FP per issue #5497
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/com\.google\.cloud/grpc-gcp@.*$</packageUrl>
-        <cpe>cpe:/a:grpc:grpc</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
         FP per issue #5491
         ]]></notes>
         <packageUrl regex="true">^pkg:maven/com\.microsoft\.azure/azure-cosmosdb@.*$</packageUrl>
@@ -5522,23 +5494,6 @@
     </suppress>
     <suppress base="true">
         <notes><![CDATA[
-        FP per issue #5854
-        akka-grpc libraries are neither part of the akka actor system nor gRPC
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/com\.lightbend\.akka\.grpc/.*$</packageUrl>
-        <cpe>cpe:/a:akka:akka</cpe>
-        <cpe>cpe:/a:lightbend:akka</cpe>
-        <cpe>cpe:/a:grpc:grpc</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
-        FP per issue #5857; akka-projection-grpc is not grpc itself
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/com\.lightbend\.akka/akka-projection-grpc.*$</packageUrl>
-        <cpe>cpe:/a:grpc:grpc</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
         FP per issue #5879
         ]]></notes>
         <packageUrl regex="true">^pkg:maven/io\.netty\.incubator/netty-incubator-codec-classes-quic@.*$</packageUrl>
@@ -5675,14 +5630,6 @@
         ]]></notes>
         <packageUrl regex="true">^pkg:maven/io\.prometheus/prometheus-metrics-model@.*$</packageUrl>
         <cpe regex="true">cpe:/a:model(_project)?:model.*</cpe>
-    </suppress>
-    <suppress base="true">
-        <notes><![CDATA[
-        FP per issue #6757 + manual improvement for related
-        ]]></notes>
-        <packageUrl regex="true">^pkg:maven/org\.apache\.sandesha2/sandesha2.*$</packageUrl>
-        <cpe>cpe:/a:apache:axis2</cpe>
-        <cpe>cpe:/a:apache:axis</cpe>
     </suppress>
     <suppress base="true">
         <notes><![CDATA[
